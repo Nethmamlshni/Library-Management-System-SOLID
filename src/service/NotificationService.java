@@ -12,6 +12,10 @@ public class NotificationService {
         history.add("To: " + recipient + " | " + message);
         sender.send(recipient, message);
     }
-    
+    public void displayNotification() {
+        System.out.println("\n--- NOTIFICATION HISTORY ---");
+        if (history.isEmpty()) { System.out.println("No notifications yet."); return; }
+        for (String item : history) System.out.println(item);
+    }
 }
 
