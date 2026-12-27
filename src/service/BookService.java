@@ -3,7 +3,7 @@ import interfaces.BookRepository;
 import model.Book;
 import java.util.List;
 
-// SRP: business rules for books are kept in this service.
+// SRP: The BookService class adheres to the Single Responsibility Principle (SRP) by focusing solely on the business logic related to managing books. It does not handle any persistence logic directly, which is delegated to the BookRepository interface. This separation of concerns ensures that the BookService class has one reason to change: changes in the business rules for managing books.
 public class BookService {
     private final BookRepository repository;
     public BookService(BookRepository repository) { this.repository = repository; }
